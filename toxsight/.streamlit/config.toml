@@ -1,0 +1,12 @@
+[theme]
+primaryColor = "#00C49A"
+backgroundColor = "#0A0F1E"
+secondaryBackgroundColor = "#111827"
+textColor = "#E8EDF5"
+font = "monospace"
+
+[server]
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false

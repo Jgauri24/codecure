@@ -1,0 +1,6 @@
+# Jupyter notebooks for EDA, feature analysis, training, and SHAP exploration.
+# Create notebooks:
+#   01_EDA.ipynb
+#   02_Features.ipynb
+#   03_Training.ipynb
+#   04_SHAP.ipynb
